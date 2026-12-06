@@ -1,6 +1,6 @@
-# Hi, I'm Radu Andrei Tonu 👋
+# Hi, I'm Tonu Radu Andrei 👋
 
-Computer Science student at **FII UAIC** (Faculty of Computer Science, Alexandru Ioan Cuza University of Iași) and Linux enthusiast focused on custom desktop environments, systems programming, and clean, keyboard-driven workflows.
+ Linux enthusiast focused on custom desktop environments, systems programming, and clean, keyboard-driven workflows.
 
 ### Featured Project
 
@@ -10,7 +10,7 @@ A lightweight, cohesive **i3-wm** desktop environment styled in AMOLED black (`#
 ### Tools & Environment
 - **OS & WM:** Linux Mint / Arch Linux · `i3-wm` · `i3blocks` · `jgmenu` · `rofi` · `picom`
 - **Languages & Core:** C/C++ · Python · Bash · Git
-- **Terminal & Editor:** `kitty` · `btop` · Neovim / VS Code
+- **Terminal & Editor:** `kitty` · `btop` · Fresh
 
 ### Connect
 - **GitHub:** [@tonuraduandrei](https://github.com)
