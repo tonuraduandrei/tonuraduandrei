@@ -4,7 +4,7 @@
 
 ### Featured Project
 
-#### 🌌 [Obsidian i3 DE](https://github.com)
+#### 🌌 [Obsidian i3 DE](https://github.com/tonuraduandrei/obsidian-i3-de)
 A lightweight, cohesive **i3-wm** desktop environment styled in AMOLED black (`#080510`) and neon purple (`#9D4EDD` / `#C77DFF`), featuring interactive `i3blocks` popups, a `jgmenu` Control Center, an auto-generated `Super + ?` keybindings cheatsheet, and a custom WebView lockscreen (`mint-lock`).
 
 ### Tools & Environment
